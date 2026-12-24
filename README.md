@@ -23,6 +23,7 @@ Small, zero-dependency repos built to pair with the essays:
 - **[`flow-hotspot-report`](https://github.com/drjazz2099/flow-hotspot-report)** *(Rust, std-only)*: Turns any git repository (and optional `docs/assumptions/` files) into a static Swiss-editorial HTML Kanban & hotspot report.
 - **[`shadow-module-seam`](https://github.com/drjazz2099/shadow-module-seam)** *(Node ESM, zero deps)*: Runnable demo of a legacy seam, anti-corruption layer, one-way shadow sync, drift reconciliation, and golden-master snapshot tests.
 - **[`pre-publish-critic`](https://github.com/drjazz2099/pre-publish-critic)** *(Agent Skill template)*: Two-stage quality gate pairing a deterministic checker with a read-only adversarial critic subagent.
+- **[`inplace-cms`](https://github.com/drjazz2099/inplace-cms)** *(Node ESM + React + MCP, zero deps)*: Drop-in inline editing primitives, transactional OCC versioning (JSON or Postgres), HTTP handler, and an MCP stdio server sharing the same content keys.
 
 ### Ecosystem & Collaboration
 

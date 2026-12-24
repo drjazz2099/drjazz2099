@@ -24,7 +24,10 @@ Small, zero-dependency repos built to pair with the essays:
 - **[`shadow-module-seam`](https://github.com/drjazz2099/shadow-module-seam)** *(Node ESM, zero deps)*: Runnable demo of a legacy seam, anti-corruption layer, one-way shadow sync, drift reconciliation, and golden-master snapshot tests.
 - **[`pre-publish-critic`](https://github.com/drjazz2099/pre-publish-critic)** *(Agent Skill template)*: Two-stage quality gate pairing a deterministic checker with a read-only adversarial critic subagent.
 
-Also worth a look for a full working Claude Code software factory plugin: **[`chaordic-io/discipline`](https://github.com/chaordic-io/discipline)** *(MIT, built by a colleague)*.
+### Ecosystem & Collaboration
+
+- **[`the-artinet-project`](https://github.com/the-artinet-project)** *(advisor & collaborator)*: Open-source Agent2Agent (A2A) and MCP orchestration ecosystem, including [`artinet-sdk`](https://github.com/the-artinet-project/artinet-sdk), [`artinet`](https://github.com/the-artinet-project/artinet), and [`cli`](https://github.com/the-artinet-project/cli).
+- **[`chaordic-io/discipline`](https://github.com/chaordic-io/discipline)** *(built by a colleague, MIT)*: Working Claude Code plugin for a light-weight, thoroughly verified software factory.
 
 ### Selected Essays
 

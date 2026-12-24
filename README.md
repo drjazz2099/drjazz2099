@@ -1,7 +1,7 @@
 # Jazz Kang
 
 Technology leader building teams, practices, and enterprise AI, from strategy to production.  
-Based in Greater Zurich · **[jazzkang.ch](https://jazzkang.ch)** · **[LinkedIn](https://www.linkedin.com/in/jazzkang/)**
+Based in Zurich · **[jazzkang.ch](https://jazzkang.ch)** · **[LinkedIn](https://www.linkedin.com/in/jazzkang/)**
 
 ---
 

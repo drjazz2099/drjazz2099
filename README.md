@@ -26,6 +26,7 @@ Small, zero-dependency repos built to pair with the essays:
 - **[`inplace-cms`](https://github.com/drjazz2099/inplace-cms)** *(Node ESM + React + MCP, zero deps)*: Drop-in inline editing primitives, transactional OCC versioning (JSON or Postgres), HTTP handler, and an MCP stdio server sharing the same content keys.
 - **[`rust-lab`](https://github.com/drjazz2099/rust-lab)** *(Rust workspace)*: Hands-on experiments covering Tokio backpressure & graceful shutdown, zero-crate FFI to macOS on-device `NaturalLanguage.framework`, and a native `wry` + `tao` desktop app with an HTML frontend.
 - **[`a2a-sandbox`](https://github.com/drjazz2099/a2a-sandbox)** *(Node ESM, zero deps)*: Five-step Agent2Agent (A2A) protocol breakdown covering Agent Cards, JSON-RPC task lifecycle, SSE streaming, multi-agent relay with loop protection, and an MCP bridge.
+- **[`multi-cloud-landing-zone`](https://github.com/drjazz2099/multi-cloud-landing-zone)** *(OpenTofu / Terraform)*: Provider-idiomatic AWS, Azure, and GCP service modules sharing one operational contract, Swiss region defaults, mocked `tofu test` suites, and CI.
 
 ### Ecosystem & Collaboration
 

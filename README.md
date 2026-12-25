@@ -27,6 +27,7 @@ Small, zero-dependency repos built to pair with the essays:
 - **[`rust-lab`](https://github.com/drjazz2099/rust-lab)** *(Rust workspace)*: Hands-on experiments covering Tokio backpressure & graceful shutdown, zero-crate FFI to macOS on-device `NaturalLanguage.framework`, and a native `wry` + `tao` desktop app with an HTML frontend.
 - **[`agent2agent-sandbox`](https://github.com/drjazz2099/agent2agent-sandbox)** *(Node ESM, zero deps)*: Five-step Agent2Agent (A2A) protocol breakdown covering Agent Cards, JSON-RPC task lifecycle, SSE streaming, multi-agent relay with loop protection, and an MCP bridge.
 - **[`multi-cloud-landing-zone`](https://github.com/drjazz2099/multi-cloud-landing-zone)** *(OpenTofu / Terraform)*: Provider-idiomatic AWS, Azure, and GCP service modules sharing one operational contract, Swiss region defaults, mocked `tofu test` suites, and CI.
+- **[`agentic-cv-studio`](https://github.com/drjazz2099/agentic-cv-studio)** *(Python, stdlib + WeasyPrint)*: Fact-grounded, multi-agent CV and cover-letter workflow template with a 0-token linter, tiered specialist review blueprints, interactive HTML word-diff viewer, and deterministic A4 PDF builds.
 
 ### Ecosystem & Collaboration
 
